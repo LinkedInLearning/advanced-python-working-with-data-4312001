@@ -1,4 +1,3 @@
-# Example file for Advanced Python: Working With Data by Joe Marini
 # Programming challenge: summarize the earthquake data
 
 import json
