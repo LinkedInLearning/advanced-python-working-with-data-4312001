@@ -9,9 +9,26 @@ fruits = ['apple', 'pear', 'orange', 'banana',
 
 # TODO: use a dictionary to count each element
 fruitCounter = dict()
+fruitCounter2 = defaultdict(int)
+fruitCounter3 = defaultdict(lambda: 100)
 
 # TODO: Count the elements in the list
+# for fruit in fruits:
+#     fruitCounter[fruit] += 1 da error porque existe frutas repetidas
 for fruit in fruits:
-    fruitCounter[fruit] += 1
+    if fruit in fruitCounter:
+        fruitCounter[fruit] += 1
+    else:
+        fruitCounter[fruit] = 1
+print("Fruitcounter: ",fruitCounter)
 
-# TODO: print the result
+for fruit in fruits:
+    fruitCounter2[fruit] += 1
+
+print("Fruitcounter2: ",fruitCounter2)
+
+for fruit in fruits:
+    fruitCounter3[fruit] += 1
+
+print("Fruitcounter3: ",fruitCounter3)
+

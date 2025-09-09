@@ -3,7 +3,7 @@
     "editor.cursorBlinking": "solid",
     "editor.fontFamily": "ui-monospace, Menlo, Monaco, 'Cascadia Mono', 'Segoe UI Mono', 'Roboto Mono', 'Oxygen Mono', 'Ubuntu Monospace', 'Source Code Pro', 'Fira Mono', 'Droid Sans Mono', 'Courier New', monospace",
     "editor.fontLigatures": false,
-    "editor.fontSize": 22,
+    "editor.fontSize": 16,
     "editor.formatOnPaste": true,
     "editor.formatOnSave": true,
     "editor.lineNumbers": "on",
@@ -16,8 +16,9 @@
     "explorer.openEditors.visible": 0,
     "files.autoSave": "afterDelay",
     "screencastMode.onlyKeyboardShortcuts": true,
-    "terminal.integrated.fontSize": 20,
-    "workbench.colorTheme": "Visual Studio Dark",
+    "terminal.integrated.fontSize": 16,
+    "workbench.colorTheme": "Default Light Modern",
     "workbench.fontAliasing": "antialiased",
-    "workbench.statusBar.visible": true
+    "workbench.statusBar.visible": true,
+    "remote.autoForwardPortsFallback": 0
 }
